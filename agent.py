@@ -79,7 +79,7 @@ st.title("👨‍🍳 Chef AI-Xora: Strategic Kitchen")
 st.caption("Smart. Waste-Aware. Budget-Conscious.")
 
 # 5. Initialization & Session State
-model = genai.GenerativeModel(model_name='gemini-1.5-flash', system_instruction=instructions)
+model = genai.GenerativeModel(model_name='gemini-2.5-flash', system_instruction=instructions)
 
 if "messages" not in st.session_state:
     st.session_state.messages = load_data()
